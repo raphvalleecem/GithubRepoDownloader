@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/GithubRepoDownloader.iml" filepath="$PROJECT_DIR$/.idea/GithubRepoDownloader.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/githubrepodownloader.iml" filepath="$PROJECT_DIR$/.idea/githubrepodownloader.iml" />
     </modules>
   </component>
 </project>

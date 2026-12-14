@@ -237,7 +237,7 @@ if __name__ == "__main__":
 
     if not validate_github_token(github_token):
         logger.error("GitHub token is invalid. Please provide a valid GitHub token.")
-        isError = True
+        # isError = True
 
     if isError:
         sys.exit(1)
